@@ -3,3 +3,9 @@
 [![AI Fluency](https://img.shields.io/badge/AI_Fluency-Framework_and_foundations-D97757?style=for-the-badge)](https://academy.claude.com/verify/d12151ca02803ef14d85fbcc99c4716c)
 
 **AI Fluency: Framework and foundations** · Anthropic (Claude Academy) · Dezembro de 2026
+
+![Cisco Networking Basics](https://img.shields.io/badge/Cisco-Networking_Basics-049FD9?style=for-the-badge)
+
+**Conceitos básicos de rede (Networking Basics)** · Cisco Networking Academy · Maio de 2026
+
+Módulos: Conceitos Básicos de Redes · Conceitos básicos de rede · Conceitos básicos do protocolo da Internet (IP) · Conceitos básicos de comunicação em rede · Conceitos Básicos de Protocolos de Redes
